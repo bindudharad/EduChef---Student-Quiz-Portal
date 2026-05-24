@@ -1,0 +1,88 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Body styling */
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Inputs and textareas */
+input, textarea {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  transition: all 0.2s;
+}
+
+input:focus, textarea:focus {
+  border-color: #7f9cf5; /* pastel blue */
+  box-shadow: 0 0 0 2px rgba(127, 156, 245, 0.2);
+}
+
+/* Card */
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+}
+
+/* Pastel colors for subjects */
+.physics { background-color: #e0f7fa; } /* light cyan */
+.chemistry { background-color: #fff3e0; } /* light orange */
+.biology { background-color: #e8f5e9; } /* light green */
+.math { background-color: #f3e5f5; } /* light purple */
+
+/* Headings */
+h1, h2, h3, h4 {
+  color: #1a202c;
+}
+
+/* Table for leaderboard */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+/* Navbar */
+nav {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+nav a:hover {
+  color: #7f9cf5; /* pastel blue */
+}
